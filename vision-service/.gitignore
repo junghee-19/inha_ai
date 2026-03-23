@@ -1,0 +1,11 @@
+.venv/
+runs/
+datasets/fiducial/images/train/*
+datasets/fiducial/images/val/*
+datasets/fiducial/labels/train/*
+datasets/fiducial/labels/val/*
+models/*.pt
+!datasets/fiducial/images/train/.gitkeep
+!datasets/fiducial/images/val/.gitkeep
+!datasets/fiducial/labels/train/.gitkeep
+!datasets/fiducial/labels/val/.gitkeep
